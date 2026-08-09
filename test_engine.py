@@ -1,15 +1,3 @@
-"""
-test_engine.py
-
-Simple, beginner-friendly test cases for inference_engine.py.
-
-No testing frameworks required - just plain Python assertions with
-clear PASS/FAIL messages, so it is easy to read for a college AI project.
-
-Run with:
-    python test_engine.py
-"""
-
 from inference_engine import InferenceEngine, KnowledgeBaseError
 
 
@@ -64,12 +52,6 @@ def test_duplicate_symptoms_are_ignored(engine):
 
 
 def test_multiple_diseases_can_fire(engine):
-    """
-    Test that multiple matching rules can fire for the same input.
-
-    These symptoms can match more than one disease according to
-    the existing knowledge base.
-    """
     symptoms = [
         "Breathlessness",
         "Wheezing",
@@ -112,15 +94,6 @@ def test_unknown_symptoms_do_not_crash(engine):
 
 
 def test_partial_symptoms_do_not_fire_rule(engine):
-    """
-    Test that an incomplete set of symptoms does not fire
-    a rule that requires additional symptoms.
-
-    Influenza requires:
-        Fever + Cough + Body Pain + Fatigue
-
-    Only two symptoms are provided here.
-    """
     results = engine.diagnose(["Fever", "Cough"])
 
     disease_names = [r["disease_name"] for r in results]
@@ -234,9 +207,6 @@ def main():
 
     print("\n=== Test Suite Complete ===")
 
-    # ---------------------------------------------------------
-    # Example usage for future gui.py
-    # ---------------------------------------------------------
 
     print("\n=== Example Usage ===")
 
