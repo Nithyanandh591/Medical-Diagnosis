@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "project": "Medical Diagnosis Expert System",
+    "purpose": "Educational demonstration of a rule-based expert system using Forward Chaining for a Fundamentals of Artificial Intelligence course project.",
+    "inference_method": "Forward Chaining",
+    "disclaimer": "This knowledge base is for educational purposes only. It does NOT provide real medical diagnosis, does not use Machine Learning or statistical models, and must not be used for actual clinical decision-making. Always consult a qualified medical professional for real health concerns."
+  },
+  "symptoms": [
+    "Fever",
+    "High Fever",
+    "Cough",
+    "Dry Cough",
+    "Sore Throat",
+    "Headache",
+    "Severe Headache",
+    "Body Pain",
+    "Fatigue",
+    "Sneezing",
+    "Runny Nose",
+    "Nausea",
+    "Vomiting",
+    "Diarrhea",
+    "Stomach Pain",
+    "Abdominal Pain",
+    "Joint Pain",
+    "Skin Rash",
+    "Breathlessness",
+    "Wheezing",
+    "Chest Discomfort",
+    "Loss of Appetite",
+    "Weakness",
+    "Chills",
+    "Eye Pain"
+  ],
+  "diseases": [
+    {
+      "id": "D001",
+      "name": "Common Cold",
+      "specialist": "General Physician",
+      "rules": [
+        {
+          "id": "R001",
+          "conditions": ["Sneezing", "Runny Nose", "Sore Throat"],
+          "conclusion": "Common Cold",
+          "explanation": "Sneezing, runny nose, and sore throat together match the rule pattern for Common Cold."
+        },
+        {
+          "id": "R002",
+          "conditions": ["Cough", "Sore Throat", "Sneezing"],
+          "conclusion": "Common Cold",
+          "explanation": "Cough combined with sore throat and sneezing matches the rule pattern for Common Cold."
+        }
+      ],
+      "precautions": [
+        "Drink warm fluids and stay hydrated",
+        "Take adequate rest",
+        "Avoid cold beverages and exposure to cold air",
+        "Consult a physician if symptoms persist beyond a week"
+      ]
+    },
+    {
+      "id": "D002",
+      "name": "Influenza",
+      "specialist": "General Physician",
+      "rules": [
+        {
+          "id": "R003",
+          "conditions": ["Fever", "Cough", "Body Pain", "Fatigue"],
+          "conclusion": "Influenza",
+          "explanation": "Fever, cough, body pain, and fatigue together match the rule pattern for Influenza."
+        },
+        {
+          "id": "R004",
+          "conditions": ["High Fever", "Chills", "Body Pain", "Headache"],
+          "conclusion": "Influenza",
+          "explanation": "High fever with chills, body pain, and headache matches the rule pattern for Influenza."
+        }
+      ],
+      "precautions": [
+        "Get plenty of rest",
+        "Stay hydrated with fluids",
+        "Avoid close contact with others to prevent spread",
+        "Consult a physician if breathing difficulty develops"
+      ]
+    },
+    {
+      "id": "D003",
+      "name": "Viral Fever",
+      "specialist": "General Physician",
+      "rules": [
+        {
+          "id": "R005",
+          "conditions": ["Fever", "Fatigue", "Body Pain", "Headache"],
+          "conclusion": "Viral Fever",
+          "explanation": "Fever accompanied by fatigue, body pain, and headache matches the rule pattern for Viral Fever."
+        },
+        {
+          "id": "R006",
+          "conditions": ["Fever", "Chills", "Weakness"],
+          "conclusion": "Viral Fever",
+          "explanation": "Fever with chills and general weakness matches the rule pattern for Viral Fever."
+        }
+      ],
+      "precautions": [
+        "Monitor body temperature regularly",
+        "Take adequate rest and stay hydrated",
+        "Consult a physician if fever persists more than 3 days"
+      ]
+    },
+    {
+      "id": "D004",
+      "name": "Migraine",
+      "specialist": "Neurologist",
+      "rules": [
+        {
+          "id": "R007",
+          "conditions": ["Severe Headache", "Eye Pain", "Nausea"],
+          "conclusion": "Migraine",
+          "explanation": "Severe headache combined with eye pain and nausea matches the rule pattern for Migraine."
+        },
+        {
+          "id": "R008",
+          "conditions": ["Severe Headache", "Vomiting"],
+          "conclusion": "Migraine",
+          "explanation": "Severe headache along with vomiting matches the rule pattern for Migraine."
+        }
+      ],
+      "precautions": [
+        "Rest in a quiet, dark room",
+        "Avoid known triggers such as bright light or loud noise",
+        "Maintain a regular sleep schedule",
+        "Consult a neurologist if episodes are frequent"
+      ]
+    },
+    {
+      "id": "D005",
+      "name": "Food Poisoning",
+      "specialist": "Gastroenterologist",
+      "rules": [
+        {
+          "id": "R009",
+          "conditions": ["Vomiting", "Diarrhea", "Stomach Pain"],
+          "conclusion": "Food Poisoning",
+          "explanation": "Vomiting, diarrhea, and stomach pain together match the rule pattern for Food Poisoning."
+        },
+        {
+          "id": "R010",
+          "conditions": ["Nausea", "Abdominal Pain", "Diarrhea", "Weakness"],
+          "conclusion": "Food Poisoning",
+          "explanation": "Nausea with abdominal pain, diarrhea, and weakness matches the rule pattern for Food Poisoning."
+        }
+      ],
+      "precautions": [
+        "Drink oral rehydration solution or clean fluids",
+        "Avoid solid or spicy food until symptoms subside",
+        "Maintain hygiene while eating and drinking",
+        "Consult a doctor if symptoms persist beyond 24-48 hours"
+      ]
+    },
+    {
+      "id": "D006",
+      "name": "Dengue",
+      "specialist": "General Physician",
+      "rules": [
+        {
+          "id": "R011",
+          "conditions": ["High Fever", "Severe Headache", "Joint Pain", "Skin Rash"],
+          "conclusion": "Dengue",
+          "explanation": "High fever with severe headache, joint pain, and skin rash matches the rule pattern for Dengue."
+        },
+        {
+          "id": "R012",
+          "conditions": ["High Fever", "Eye Pain", "Joint Pain", "Fatigue"],
+          "conclusion": "Dengue",
+          "explanation": "High fever combined with eye pain, joint pain, and fatigue matches the rule pattern for Dengue."
+        }
+      ],
+      "precautions": [
+        "Stay hydrated and rest adequately",
+        "Avoid mosquito exposure and use protection",
+        "Monitor for warning signs like bleeding or severe abdominal pain",
+        "Seek immediate medical attention for confirmatory testing"
+      ]
+    },
+    {
+      "id": "D007",
+      "name": "Typhoid",
+      "specialist": "General Physician",
+      "rules": [
+        {
+          "id": "R013",
+          "conditions": ["High Fever", "Abdominal Pain", "Loss of Appetite", "Weakness"],
+          "conclusion": "Typhoid",
+          "explanation": "High fever with abdominal pain, loss of appetite, and weakness matches the rule pattern for Typhoid."
+        },
+        {
+          "id": "R014",
+          "conditions": ["Fever", "Headache", "Stomach Pain", "Loss of Appetite"],
+          "conclusion": "Typhoid",
+          "explanation": "Fever with headache, stomach pain, and loss of appetite matches the rule pattern for Typhoid."
+        }
+      ],
+      "precautions": [
+        "Drink only clean, boiled or filtered water",
+        "Maintain proper food hygiene",
+        "Take adequate rest",
+        "Consult a physician for confirmatory testing"
+      ]
+    },
+    {
+      "id": "D008",
+      "name": "Asthma",
+      "specialist": "Pulmonologist",
+      "rules": [
+        {
+          "id": "R015",
+          "conditions": ["Breathlessness", "Wheezing", "Chest Discomfort"],
+          "conclusion": "Asthma",
+          "explanation": "Breathlessness with wheezing and chest discomfort matches the rule pattern for Asthma."
+        },
+        {
+          "id": "R016",
+          "conditions": ["Wheezing", "Cough", "Breathlessness"],
+          "conclusion": "Asthma",
+          "explanation": "Wheezing along with cough and breathlessness matches the rule pattern for Asthma."
+        }
+      ],
+      "precautions": [
+        "Avoid known allergens and triggers such as dust or smoke",
+        "Keep prescribed inhalers accessible",
+        "Practice breathing exercises as advised by a doctor",
+        "Consult a pulmonologist for proper evaluation"
+      ]
+    },
+    {
+      "id": "D009",
+      "name": "Gastritis",
+      "specialist": "Gastroenterologist",
+      "rules": [
+        {
+          "id": "R017",
+          "conditions": ["Stomach Pain", "Nausea", "Loss of Appetite"],
+          "conclusion": "Gastritis",
+          "explanation": "Stomach pain with nausea and loss of appetite matches the rule pattern for Gastritis."
+        },
+        {
+          "id": "R018",
+          "conditions": ["Abdominal Pain", "Vomiting", "Loss of Appetite"],
+          "conclusion": "Gastritis",
+          "explanation": "Abdominal pain with vomiting and loss of appetite matches the rule pattern for Gastritis."
+        }
+      ],
+      "precautions": [
+        "Avoid spicy, oily, and acidic foods",
+        "Eat smaller, more frequent meals",
+        "Avoid empty-stomach consumption of irritants like caffeine",
+        "Consult a gastroenterologist if pain persists"
+      ]
+    },
+    {
+      "id": "D010",
+      "name": "Pneumonia",
+      "specialist": "Pulmonologist",
+      "rules": [
+        {
+          "id": "R019",
+          "conditions": ["High Fever", "Cough", "Breathlessness", "Chest Discomfort"],
+          "conclusion": "Pneumonia",
+          "explanation": "High fever with cough, breathlessness, and chest discomfort matches the rule pattern for Pneumonia."
+        },
+        {
+          "id": "R020",
+          "conditions": ["Fever", "Chills", "Cough", "Weakness"],
+          "conclusion": "Pneumonia",
+          "explanation": "Fever with chills, cough, and weakness matches the rule pattern for Pneumonia."
+        }
+      ],
+      "precautions": [
+        "Take complete rest and stay hydrated",
+        "Avoid exposure to cold and polluted environments",
+        "Seek prompt medical attention for breathing difficulty",
+        "Consult a pulmonologist for chest examination"
+      ]
+    }
+  ]
+}
