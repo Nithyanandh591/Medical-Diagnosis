@@ -1,12 +1,3 @@
-"""
-app.py
-
-Main entry point for the Medical Diagnosis Expert System.
-
-Run with:
-    python app.py
-"""
-
 import tkinter as tk
 
 from gui import MedicalDiagnosisGUI
